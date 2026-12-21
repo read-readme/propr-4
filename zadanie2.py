@@ -72,7 +72,7 @@ class TripBuilder:
         return self
 
     def add_attraction(self, attraction):
-        self.trip.attra ctions.append(attraction)
+        self.trip.attractions.append(attraction)
         return self
 
     def build(self):
